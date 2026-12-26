@@ -181,7 +181,8 @@ string ReadString(istream& in)
 {
 	int len = ReadInt(in);
 	string out;
-	if(len > 0x4000)
+	// Some models of the game carry 3ds Max notes longer than 16 KB
+	if(len > 0x100000)
 	{
 		throw runtime_error("String too long. Not a NIF file or unsupported format?");
 	}
