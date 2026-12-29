@@ -535,6 +535,7 @@ set(sources
     src/obj/NiVisData.cpp
     src/obj/NiWireframeProperty.cpp
     src/obj/NiZBufferProperty.cpp
+    src/obj/NsPgToonExtraData.cpp
     src/obj/RootCollisionNode.cpp
     src/obj/SkyShaderProperty.cpp
     src/obj/TallGrassShaderProperty.cpp

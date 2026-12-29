@@ -447,6 +447,7 @@ All rights reserved.  Please see niflib.h for license. */
 #include "../../include/obj/bhkTransformShape.h"
 #include "../../include/obj/bhkWorldObject.h"
 #include "../../include/obj/hkPackedNiTriStripsData.h"
+#include "../../include/obj/NsPgToonExtraData.h"
 
 namespace Niflib
 {
@@ -1016,5 +1017,7 @@ void RegisterObjects()
 	ObjectRegistry::RegisterObject("BSFurnitureMarkerNode", BSFurnitureMarkerNode::Create);
 	ObjectRegistry::RegisterObject("BSLeafAnimNode", BSLeafAnimNode::Create);
 	ObjectRegistry::RegisterObject("BSTreeNode", BSTreeNode::Create);
+	ObjectRegistry::RegisterObject("NPTR_ISShader_v2", NPTR_ISShader_v2::Create);
+	ObjectRegistry::RegisterObject("NsPgToonExtraData", NsPgToonExtraData::Create);
 }
 } // namespace Niflib
